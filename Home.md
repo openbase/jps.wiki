@@ -7,7 +7,7 @@
 <dependency>
     <groupId>org.openbase</groupId>
     <artifactId>jps</artifactId>
-    <version>[3.2,3.3-SNAPSHOT)</version>
+    <version>[3.2,3.3-alpha)</version>
 </dependency>
 ```
 
